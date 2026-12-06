@@ -13,7 +13,7 @@
 
 ## Career Summary
 👩‍🎓 BCA student passionate about technology and innovation.<br>
-⚓ Interested in Data Analytics and Business Intelligence.<br>
+⚓ Interested in Research Analytics and Business Intelligence.<br>
 🤖 Exploring Artificial Intelligence, Machine Learning, and Neural Networks.<br>
 💻 Familiar with Python, SQL, Power BI, HTML, and CSS.<br>
 📍 Focused on building practical projects and continuously developing technical skills.
